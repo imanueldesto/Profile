@@ -1,0 +1,81 @@
+body{
+    background: linear-gradient(#9108dd 0%,#dd4c4f 40%,#7420d3 100%);
+}
+.profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 120px;
+}
+.foto {
+    width: 200px;
+}
+.profile h2 {
+    color:white;
+}
+.profile h4 {
+    color:white;
+    transform: translateY(-7px);
+}
+.biodata {
+    background: linear-gradient(#ffffff 0%,#ffffffd0 40%,#ffffff00 100%);
+    margin-top: -5px;
+    padding-bottom: 100px;
+    padding-top: 55px;
+
+}
+.row{
+    padding: 0px 20px;
+}
+.hobby{
+    padding-top: 55px;
+}
+.footer{
+    background-color: #fff;
+    padding-bottom: 20px;
+}
+.contact a {
+    color: black;
+    font-size: 30px;
+}
+.watermark{
+    padding-top: 30px;
+}
+.card{
+    transition: 0.3s;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card img{
+    height: 250px;
+    object-fit: cover;
+}
+html{
+    scroll-behavior: smooth;
+}
+.col-sm h4{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.col-sm p{
+    line-height: 32px;
+    font-size: 20px;
+}
+.btn-danger{
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px black;
+}
+.btn-danger{
+    background-color: #b22222;
+    border: none;
+}
